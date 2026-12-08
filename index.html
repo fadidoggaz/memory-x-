@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory X - Jeu de mémoire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header class="header">
+            <span class="edition">ARDUINO • WEB EDITION</span>
+            <h1>MEMORY <span>X</span></h1>
+            <p>Observe • Mémorise • Reproduis</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat">
+                <span>NIVEAU</span>
+                <strong id="level">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>RECORD</span>
+                <strong id="record">0</strong>
+            </div>
+        </section>
+
+        <div id="status" class="status" aria-live="polite">
+            Prêt à tester ta mémoire ?
+        </div>
+
+        <section class="game-board">
+            <button class="pad red" data-color="red"
+                aria-label="Rouge">1</button>
+
+            <button class="pad yellow" data-color="yellow"
+                aria-label="Jaune">2</button>
+
+            <button class="pad green" data-color="green"
+                aria-label="Vert">3</button>
+
+            <button class="pad blue" data-color="blue"
+                aria-label="Bleu">4</button>
+        </section>
+
+        <button id="start-btn" class="start-btn">
+            ▶ Commencer la partie
+        </button>
+
+        <div class="controls">
+            <button id="sound-btn">🔊 Son activé</button>
+            <button id="rules-btn">ⓘ Règles du jeu</button>
+        </div>
+
+        <footer>
+            <p>MEMORY X — Jeu de mémoire interactif</p>
+            <p>Physical & Digital Experience</p>
+        </footer>
+
+    </main>
+
+    <dialog id="rules-modal">
+        <h2>Règles du jeu</h2>
+        <p>1. Observe la séquence lumineuse.</p>
+        <p>2. Mémorise l'ordre des couleurs.</p>
+        <p>3. Reproduis la même séquence.</p>
+        <p>4. Chaque réussite augmente la difficulté.</p>
+        <p>5. Une erreur termine la partie.</p>
+        <button id="close-rules">Fermer</button>
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
